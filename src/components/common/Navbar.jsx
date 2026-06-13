@@ -121,7 +121,7 @@ const Navbar = () => {
                   href="/signup"
                   className="btn btn-primary btn-sm px-6 rounded-full shadow-lg shadow-primary/20"
                 >
-                  Sign Up
+                  Register
                 </Link>
               </div>
             )}
